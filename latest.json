@@ -1,7 +1,7 @@
 {
-  "versionCode": 0,
-  "versionName": "0.0.0",
-  "apkUrl": "",
-  "sha256": "",
-  "releaseNotes": "Обновлений пока нет."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/evlazurenko-crypto/turbokraski-updates/releases/download/v1.2/TurboKraski-1.2.apk",
+  "sha256": "7f18d83d1689edf45e84260e25585454fe7812a3b4c81102e3c784ca1d40ad1c",
+  "releaseNotes": "Улучшения интерфейса, расширенная палитра и подготовка гаража к новым категориям транспорта."
 }
