@@ -2,6 +2,6 @@
   "versionCode": 6,
   "versionName": "1.4.1",
   "apkUrl": "https://github.com/evlazurenko-crypto/turbokraski-updates/releases/download/v1.4.1/TurboKraski-1.4.1.apk",
-  "sha256": "5cab76c8582f158864df2b945d7288efa92b2d3837ec39af33fd58f97cc98964",
-  "releaseNotes": "Гараж расширен до 250 моделей в пяти категориях; добавлен круговой выбор цвета. Проверьте раскрашивание новых категорий."
+  "sha256": "1d471c7cbb46fdd497cfbfe886ffa8bf9ce4b45affba1947005190b672d26209",
+  "releaseNotes": "Улучшена заливка отдельных областей новых категорий; добавлено 54 автомобильные наклейки и фильтры по темам."
 }
