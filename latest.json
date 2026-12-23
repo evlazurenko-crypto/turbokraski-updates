@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.1",
-  "apkUrl": "https://github.com/evlazurenko-crypto/turbokraski-updates/releases/download/v1.4.1/TurboKraski-1.4.1.apk",
-  "sha256": "1d471c7cbb46fdd497cfbfe886ffa8bf9ce4b45affba1947005190b672d26209",
+  "versionCode": 7,
+  "versionName": "1.4.2",
+  "apkUrl": "https://github.com/evlazurenko-crypto/turbokraski-updates/releases/download/v1.4.2/TurboKraski-1.4.2.apk",
+  "sha256": "9bdecd28c11d97a86d504320ba31fb909c98386b8b46971bf85a10ad7f99be4a",
   "releaseNotes": "Улучшена заливка отдельных областей новых категорий; добавлено 54 автомобильные наклейки и фильтры по темам."
 }
