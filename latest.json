@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/evlazurenko-crypto/turbokraski-updates/releases/download/v1.3/TurboKraski-1.3.apk",
-  "sha256": "594f3a2ed425e40a29c44e9dc40afc0c76709d64cae4166ba3d686f62ee210c2",
-  "releaseNotes": "Исправлена палитра 72 цветов; добавлены 32 раскраски: спецслужбы, строительная техника, поезда и общественный транспорт."
-}
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/evlazurenko-crypto/turbokraski-updates/releases/download/v1.4/TurboKraski-1.4.apk",
+  "sha256": "cca7403451d4dfe611bb91c6861854711a9795c2dea1270f9cbd34b6e0f32462",
+  "releaseNotes": "Гараж расширен до 250 моделей в пяти категориях; добавлен круговой выбор цвета. Проверьте раскрашивание новых категорий."
+}\n
